@@ -1,0 +1,128 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Liverpool FC</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <!-- Skip to Main Content link -->
+    <a href="#main" class="skip-link">Skip to Main Content</a>
+
+    <header>
+        <h1>Liverpool FC</h1>
+    </header>
+
+    <nav>
+        <img src="https://upload.wikimedia.org/wikipedia/en/0/0c/Liverpool_FC.svg" alt="Liverpool Logo" />
+        <ul>
+            <li><a href="#history">History</a></li>
+            <li><a href="#players">Players</a></li>
+            <li><a href="#stadium">Stadium</a></li>
+        </ul>
+    </nav>
+
+    <main id="main">
+        <section id="history" class="grid">
+            <div>
+                <h2>History</h2>
+                <p>Liverpool FC is one of the most successful football clubs in England, founded in 1892.</p>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/0/0e/Anfield.jpg" alt="Anfield" />
+            </div>
+            <div>
+                <p>The club has won numerous titles including Premier League, Champions League, and FA Cup trophies.</p>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Liverpool_Trophy_Cabinet.jpg" alt="Trophies" />
+            </div>
+        </section>
+
+        <section id="players" class="flex">
+            <div>
+                <h2>Key Players</h2>
+                <p>Some of Liverpool's iconic players include Steven Gerrard, Mohamed Salah, and Virgil van Dijk.</p>
+            </div>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/6d/Mohamed_Salah_2018.jpg" alt="Salah" />
+            <img src="https://upload.wikimedia.org/wikipedia/commons/2/2c/Virgil_van_Dijk_2018.jpg" alt="Van Dijk" />
+        </section>
+
+        <section id="stadium" class="grid">
+            <div>
+                <h2>Anfield Stadium</h2>
+                <p>Anfield has been Liverpool's home for over 130 years.</p>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/d/df/Anfield_2019.jpg" alt="Anfield stadium" />
+            </div>
+            <div>
+                <p>Known for its atmosphere, especially the famous Kop stand.</p>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/9/9e/The_Kop_Anfield.jpg" alt="The Kop" />
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Liverpool FC Fan Page</p>
+    </footer>
+</body>
+</html>
+
+
+
+/* styles.css */
+
+/* Skip link */
+.skip-link {
+    position: absolute;
+    top: -40px;
+    left: 10px;
+    background: yellow;
+    padding: 5px;
+}
+.skip-link:focus { top: 10px; }
+
+/* Commented out existing li styling */
+/* li { list-style: none; } */
+
+nav {
+    display: inline-block;
+    width: 80%;
+}
+
+/* Descendent selector: only the image in nav */
+nav img {
+    width: 10%;
+}
+
+/* Grid styling */
+.grid {
+    display: grid;
+    grid-template-columns: 40% 40%;
+    justify-content: center;
+    align-items: start;
+    row-gap: 20px;
+}
+
+/* Descendent selector to style only images inside grid */
+.grid img {
+    width: 100%;
+}
+
+/* Flexbox section */
+.flex {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.flex img {
+    width: 200px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+header, footer {
+    text-align: center;
+}
